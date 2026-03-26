@@ -1,0 +1,8 @@
+[INFO] 18-02-2026 03:22:38 [main] [Tests.TC03_CartTest.setup(TC03_CartTest.java:33)] - Edge driver is opened
+[INFO] 18-02-2026 03:22:40 [main] [Tests.TC03_CartTest.setup(TC03_CartTest.java:35)] - Page is redirected to the URL
+[INFO] 18-02-2026 03:22:41 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case comparingPricesTC started
+[INFO] 18-02-2026 03:22:42 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:69)] - randomNumber3
+[INFO] 18-02-2026 03:22:42 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:69)] - randomNumber5
+[INFO] 18-02-2026 03:22:42 [main] [Pages.P02_LandingPage.getTotalPriceOfSelectedProducts(P02_LandingPage.java:102)] - Total price 23.98
+[INFO] 18-02-2026 03:22:43 [main] [Pages.P03_CartPage.getTotalPriceOfCartPage(P03_CartPage.java:29)] - Total price 23.98
+[INFO] 18-02-2026 03:22:43 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case comparingPricesTC passed

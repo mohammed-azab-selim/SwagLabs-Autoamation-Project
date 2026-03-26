@@ -1,0 +1,8 @@
+[INFO] 24-02-2026 02:11:08 [main] [Tests.TC05_OverviewTest.setup(TC05_OverviewTest.java:33)] - Edge driver is opened
+[INFO] 24-02-2026 02:11:12 [main] [Tests.TC05_OverviewTest.setup(TC05_OverviewTest.java:35)] - Page is redirected to the URL
+[INFO] 24-02-2026 02:11:12 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkoutStepTwoTc started
+[INFO] 24-02-2026 02:11:13 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 24-02-2026 02:11:15 [main] [Tests.TC05_OverviewTest.checkoutStepTwoTc(TC05_OverviewTest.java:55)] - fTest-٢٠٢٦-٠٢-٢٤-٢-١١-٠٠ص lTest-٢٠٢٦-٠٢-٢٤-٢-١١-٠٠ص 78628
+[INFO] 24-02-2026 02:11:15 [main] [Pages.P05_OverviewPage.calculateTotalPrice(P05_OverviewPage.java:33)] - Calculated total price: 140.34
+[INFO] 24-02-2026 02:11:16 [main] [Pages.P05_OverviewPage.getTotal(P05_OverviewPage.java:28)] - Actual total price: 140.34
+[INFO] 24-02-2026 02:11:16 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkoutStepTwoTc passed

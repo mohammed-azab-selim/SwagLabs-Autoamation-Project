@@ -1,0 +1,53 @@
+[INFO] 24-02-2026 00:29:23 [main] [Tests.TC01_LoginTest.setup(TC01_LoginTest.java:28)] - Edge driver is opened
+[INFO] 24-02-2026 00:29:27 [main] [Tests.TC01_LoginTest.setup(TC01_LoginTest.java:30)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:29:27 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case validLoginTC started
+[INFO] 24-02-2026 00:29:28 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case validLoginTC passed
+[INFO] 24-02-2026 00:29:31 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 24-02-2026 00:29:34 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:29:34 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case addingRandomProductsToCartTC started
+[INFO] 24-02-2026 00:29:34 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 1
+[INFO] 24-02-2026 00:29:35 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 2
+[INFO] 24-02-2026 00:29:35 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 6
+[INFO] 24-02-2026 00:29:35 [main] [Pages.P02_LandingPage.getNumberOfProductsOnCartIcon(P02_LandingPage.java:44)] - number of products on cart:3
+[INFO] 24-02-2026 00:29:35 [main] [Pages.P02_LandingPage.getNumberOfSelectedProducts(P02_LandingPage.java:55)] - selected products:3
+[INFO] 24-02-2026 00:29:35 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case addingRandomProductsToCartTC passed
+[INFO] 24-02-2026 00:29:37 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 24-02-2026 00:29:40 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:29:40 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkingNumberOfSelectedProductsTC started
+[INFO] 24-02-2026 00:29:41 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 24-02-2026 00:29:42 [main] [Pages.P02_LandingPage.getNumberOfProductsOnCartIcon(P02_LandingPage.java:44)] - number of products on cart:6
+[INFO] 24-02-2026 00:29:42 [main] [Pages.P02_LandingPage.getNumberOfSelectedProducts(P02_LandingPage.java:55)] - selected products:6
+[INFO] 24-02-2026 00:29:42 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkingNumberOfSelectedProductsTC passed
+[INFO] 24-02-2026 00:29:45 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 24-02-2026 00:29:48 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:29:48 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case clickOnCartIcon started
+[INFO] 24-02-2026 00:29:49 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case clickOnCartIcon passed
+[INFO] 24-02-2026 00:29:51 [main] [Tests.TC03_CartTest.setup(TC03_CartTest.java:30)] - Edge driver is opened
+[INFO] 24-02-2026 00:29:54 [main] [Tests.TC03_CartTest.setup(TC03_CartTest.java:32)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:29:54 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case comparingPricesTC started
+[INFO] 24-02-2026 00:29:55 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 3
+[INFO] 24-02-2026 00:29:55 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 4
+[INFO] 24-02-2026 00:29:56 [main] [Pages.P02_LandingPage.getTotalPriceOfSelectedProducts(P02_LandingPage.java:90)] - Total price 65.98
+[INFO] 24-02-2026 00:29:56 [main] [Pages.P03_CartPage.getTotalPriceOfCartPage(P03_CartPage.java:29)] - Total price 65.98
+[INFO] 24-02-2026 00:29:56 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case comparingPricesTC passed
+[INFO] 24-02-2026 00:29:58 [main] [Tests.TC04_CheckoutTest.setup(TC04_CheckoutTest.java:36)] - Edge driver is opened
+[INFO] 24-02-2026 00:30:02 [main] [Tests.TC04_CheckoutTest.setup(TC04_CheckoutTest.java:38)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:30:02 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkoutStepOneTc started
+[INFO] 24-02-2026 00:30:02 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 2
+[INFO] 24-02-2026 00:30:03 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 4
+[INFO] 24-02-2026 00:30:04 [main] [Tests.TC04_CheckoutTest.checkoutStepOneTc(TC04_CheckoutTest.java:58)] - fTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص lTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص 37346
+[INFO] 24-02-2026 00:30:04 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkoutStepOneTc passed
+[INFO] 24-02-2026 00:30:07 [main] [Tests.TC05_OverviewTest.setup(TC05_OverviewTest.java:33)] - Edge driver is opened
+[INFO] 24-02-2026 00:30:10 [main] [Tests.TC05_OverviewTest.setup(TC05_OverviewTest.java:35)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:30:10 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkoutStepTwoTc started
+[INFO] 24-02-2026 00:30:11 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 24-02-2026 00:30:13 [main] [Tests.TC05_OverviewTest.checkoutStepTwoTc(TC05_OverviewTest.java:55)] - fTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص lTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص 78340
+[INFO] 24-02-2026 00:30:13 [main] [Pages.P05_OverviewPage.calculateTotalPrice(P05_OverviewPage.java:33)] - Calculated total price: 140.34
+[INFO] 24-02-2026 00:30:13 [main] [Pages.P05_OverviewPage.getTotal(P05_OverviewPage.java:28)] - Actual total price: 140.34
+[INFO] 24-02-2026 00:30:13 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkoutStepTwoTc passed
+[INFO] 24-02-2026 00:30:15 [main] [Tests.TC06_FinishingOrderTest.setup(TC06_FinishingOrderTest.java:33)] - Edge driver is opened
+[INFO] 24-02-2026 00:30:18 [main] [Tests.TC06_FinishingOrderTest.setup(TC06_FinishingOrderTest.java:35)] - Page is redirected to the URL
+[INFO] 24-02-2026 00:30:18 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case finishOrderTC started
+[INFO] 24-02-2026 00:30:19 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 24-02-2026 00:30:21 [main] [Tests.TC06_FinishingOrderTest.finishOrderTC(TC06_FinishingOrderTest.java:55)] - fTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص lTest-٢٠٢٦-٠٢-٢٤-١٢-٢٩-١٣ص 42217
+[INFO] 24-02-2026 00:30:21 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case finishOrderTC passed

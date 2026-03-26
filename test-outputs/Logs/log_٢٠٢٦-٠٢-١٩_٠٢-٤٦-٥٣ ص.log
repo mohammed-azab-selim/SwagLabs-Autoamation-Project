@@ -1,0 +1,7 @@
+[INFO] 19-02-2026 02:46:53 [main] [Tests.TC04_CheckoutTest.setup(TC04_CheckoutTest.java:39)] - Edge driver is opened
+[INFO] 19-02-2026 02:46:56 [main] [Tests.TC04_CheckoutTest.setup(TC04_CheckoutTest.java:41)] - Page is redirected to the URL
+[INFO] 19-02-2026 02:46:56 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkoutStepOneTc started
+[INFO] 19-02-2026 02:46:57 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber4
+[INFO] 19-02-2026 02:46:57 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber5
+[INFO] 19-02-2026 02:47:00 [main] [Tests.TC04_CheckoutTest.checkoutStepOneTc(TC04_CheckoutTest.java:61)] - fTest-٢٠٢٦-٠٢-١٩-٢-٤٦-١١ص lTest-٢٠٢٦-٠٢-١٩-٢-٤٦-١١ص 25841
+[INFO] 19-02-2026 02:47:00 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkoutStepOneTc passed

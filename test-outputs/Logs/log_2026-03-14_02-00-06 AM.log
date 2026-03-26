@@ -1,0 +1,20 @@
+[INFO] 14-03-2026 02:00:06 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 14-03-2026 02:00:07 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 14-03-2026 02:00:08 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case addingRandomProductsToCartTC started
+[INFO] 14-03-2026 02:00:09 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 1
+[INFO] 14-03-2026 02:00:09 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 5
+[INFO] 14-03-2026 02:00:09 [main] [Pages.P02_LandingPage.addRandomProducts(P02_LandingPage.java:66)] - randomNumber 6
+[INFO] 14-03-2026 02:00:09 [main] [Pages.P02_LandingPage.getNumberOfProductsOnCartIcon(P02_LandingPage.java:44)] - number of products on cart:3
+[INFO] 14-03-2026 02:00:09 [main] [Pages.P02_LandingPage.getNumberOfSelectedProducts(P02_LandingPage.java:55)] - selected products:3
+[INFO] 14-03-2026 02:00:09 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case addingRandomProductsToCartTC passed
+[INFO] 14-03-2026 02:00:12 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 14-03-2026 02:00:14 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 14-03-2026 02:00:14 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkingNumberOfSelectedProductsTC started
+[INFO] 14-03-2026 02:00:14 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 14-03-2026 02:00:15 [main] [Pages.P02_LandingPage.getNumberOfProductsOnCartIcon(P02_LandingPage.java:44)] - number of products on cart:6
+[INFO] 14-03-2026 02:00:16 [main] [Pages.P02_LandingPage.getNumberOfSelectedProducts(P02_LandingPage.java:55)] - selected products:6
+[INFO] 14-03-2026 02:00:16 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case checkingNumberOfSelectedProductsTC passed
+[INFO] 14-03-2026 02:00:18 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:30)] - Edge driver is opened
+[INFO] 14-03-2026 02:00:20 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Page is redirected to the URL
+[INFO] 14-03-2026 02:00:20 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case clickOnCartIcon started
+[INFO] 14-03-2026 02:00:21 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case clickOnCartIcon passed

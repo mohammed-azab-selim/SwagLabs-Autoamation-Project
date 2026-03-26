@@ -1,0 +1,6 @@
+[INFO] 22-02-2026 05:44:47 [main] [Tests.TC06_FinishingOrderTest.setup(TC06_FinishingOrderTest.java:33)] - Edge driver is opened
+[INFO] 22-02-2026 05:44:50 [main] [Tests.TC06_FinishingOrderTest.setup(TC06_FinishingOrderTest.java:35)] - Page is redirected to the URL
+[INFO] 22-02-2026 05:44:51 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case finishOrderTC started
+[INFO] 22-02-2026 05:44:52 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:34)] - number of all products:6
+[INFO] 22-02-2026 05:44:55 [main] [Tests.TC06_FinishingOrderTest.finishOrderTC(TC06_FinishingOrderTest.java:55)] - fTest-٢٠٢٦-٠٢-٢٢-٥-٤٤-٠٥ص lTest-٢٠٢٦-٠٢-٢٢-٥-٤٤-٠٥ص 85301
+[INFO] 22-02-2026 05:44:56 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:14)] - Test Case finishOrderTC passed

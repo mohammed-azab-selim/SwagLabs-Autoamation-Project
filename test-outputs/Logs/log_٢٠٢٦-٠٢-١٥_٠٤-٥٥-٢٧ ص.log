@@ -1,0 +1,7 @@
+[INFO] 15-02-2026 04:55:27 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:32)] - Edge driver is opened
+[INFO] 15-02-2026 04:55:28 [main] [Tests.TC02_LandingTest.setup(TC02_LandingTest.java:34)] - Page is redirected to the URL
+[INFO] 15-02-2026 04:55:29 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:10)] - Test Case checkingNumberOfSelectedProductsTC started
+[INFO] 15-02-2026 04:55:31 [main] [Pages.P02_LandingPage.addAllProductsToCart(P02_LandingPage.java:30)] - number of all products:6
+[INFO] 15-02-2026 04:55:32 [main] [Pages.P02_LandingPage.getNumberOfProductsOnCartIcon(P02_LandingPage.java:40)] - number of products on cart:6
+[INFO] 15-02-2026 04:55:33 [main] [Pages.P02_LandingPage.getNumberOfSelectedProducts(P02_LandingPage.java:51)] - selected products:6
+[INFO] 15-02-2026 04:55:33 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case checkingNumberOfSelectedProductsTC failed
