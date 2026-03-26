@@ -24,7 +24,7 @@ public class TC03_CartTest {
     private final String USERNAME = DataUtils.getJsonData("validLogin", "username");
     private final String PASSWORD = DataUtils.getJsonData("validLogin", "password");
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void setup() throws IOException {
         setupDriver(getpropertyValue("environment", "Browser"));
         LogUtils.info("Edge driver is opened");
@@ -46,7 +46,7 @@ public class TC03_CartTest {
         Assert.assertTrue(new P03_CartPage(getDriver()).comparingPrices(totalPrice));
     }
 
-    @AfterMethod
+    @AfterMethod(alwaysRun = true)
     public void quit() {
         quitDriver();
     }
